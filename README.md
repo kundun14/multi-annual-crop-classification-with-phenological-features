@@ -117,14 +117,8 @@ The Gaussian function was fitted using the `gslnls` library in R by non-linear l
 
 ## 🧩 Some results
 
-**Figure 2. Field Characterization**  
-Characterization of farmers’ parcels assessed in the study area.  
-(A) Number of fields per cropland type and season (main and secondary).  
-(B) Field size distribution of parcels where SOC was measured.  
-![Field characterization](figures/fig2.PNG)
-
-**Figure 3. Gaussian NDVI Fitting Example**  
-![Gaussian NDVI fitting](figures/fig3.PNG)
+**Figure 2. Gaussian NDVI Fitting Example**  
+![Gaussian NDVI fitting](figures/GAUSS_FEATURES_v3.png)
 
 ---
 
