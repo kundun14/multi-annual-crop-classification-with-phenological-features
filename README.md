@@ -118,7 +118,7 @@ The Gaussian function was fitted using the `gslnls` library in R by non-linear l
 ## 🧩 Some results
 
 **Figure 2. Gaussian NDVI Fitting Example**  
-![Gaussian NDVI fitting](figures/GAUSS_FEATURES_v3.png)
+![Gaussian NDVI fitting](figures/fig_gauss.png)
 
 ---
 
