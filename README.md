@@ -71,19 +71,36 @@ Optional (for Sentinel-2 download and analysis):
 
 ---
 
-## 🧩 Figures
-
-**Figure 1. Sentinel-2 Processing Workflow**  
+**Figure 1. Sentinel-2 Processing and classification Workflow**  
 ![Sentinel 2 workflow](figures/fig_1.png)
+
+
+A Gaussian function was used to model crop seasonal phenology, fitting NDVI time series in a way that preserves the maximum amount of information while simultaneously reducing the dimensionality of the data [Potgieter et al., 2013]. The function was parameterized using the following equation:
+
+$$
+\widehat{\mathrm{NDVI}} = \mathrm{NDVI}_{\mathrm{MAX}} \cdot \exp\Bigg(-0.5 \cdot \frac{(\mathrm{MAP}-\mu)^2}{\sigma^2} \Bigg)
+$$
+
+where:  
+- $\mathrm{NDVI}_{\mathrm{MAX}}$ is the NDVI value at peak canopy cover time,  
+- $\mu$ is the time to reach maximum canopy cover,  
+- $\sigma$ is the full width at half maximum of the fitted curve (related to the growing period length),  
+- MAP (Months After Planting) tracks crop development time.  
+
+Only cropland fields with at least eight valid Sentinel-2 scenes were retained.  
+The Gaussian function was fitted using the `gslnls` library in R by non-linear least squares using the Marquardt method [Levenberg, 1944]. The resulting parameters — $\mathrm{NDVI}_{\mathrm{MAX}}, \mu$, and $\sigma$ — were used as features for cropland classification.
+
+
+## 🧩 Some results
 
 **Figure 2. Field Characterization**  
 Characterization of farmers’ parcels assessed in the study area.  
 (A) Number of fields per cropland type and season (main and secondary).  
 (B) Field size distribution of parcels where SOC was measured.  
-![Field characterization](figures/fig_2.png)
+![Field characterization](figures/fig2.png)
 
 **Figure 3. Gaussian NDVI Fitting Example**  
-![Gaussian NDVI fitting](figures/fig.png)
+![Gaussian NDVI fitting](figures/fig3.png)
 
 ---
 
