@@ -138,4 +138,6 @@ You are free to reuse, modify, and distribute this work with proper attribution.
 
 ## 🙌 Acknowledgments
 
-This research was funded by the Sustainable Farming CGIAR Science Program and the Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) through the fund for the promotion of innovation in agriculture (i4Ag), Agreement 543 N◦: 81275993; and as part of the CGIAR Initiative on Excellence in Agronomy, now integrated into the CGIAR Sustainable Farming Science Program. CGIAR research is supported by contributions to the CGIAR Trust Fund. CGIAR is a global research partnership for a food-secure future dedicated to transforming food, land, and water systems in a climate crisis.
+## 🙌 Acknowledgments
+
+This research was funded by the Sustainable Farming CGIAR Science Program and the Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) through the fund for the promotion of innovation in agriculture (i4Ag), Agreement 543 N◦: 81275993; and as part of the [CGIAR Initiative on Excellence in Agronomy](https://www.cgiar.org/initiative/excellence-in-agronomy/), now integrated into the CGIAR Sustainable Farming Science Program. CGIAR research is supported by contributions to the CGIAR Trust Fund. CGIAR is a global research partnership for a food-secure future dedicated to transforming food, land, and water systems in a climate crisis.
