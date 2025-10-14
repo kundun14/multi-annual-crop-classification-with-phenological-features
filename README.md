@@ -94,6 +94,8 @@ export_s2_images(
     dates=('2021-08-01', '2021-12-31'),
     crs='EPSG:32718'
 )
+```
+
 
 ### Phenological modeling
 
