@@ -75,6 +75,28 @@ Optional (for Sentinel-2 download and analysis):
 ![Sentinel 2 workflow](figures/fig_1.png)
 
 
+### Sentinel-2 Data Acquisition
+
+Sentinel-2 imagery was downloaded from **Google Earth Engine (GEE)** using a custom Python script.  
+The following example demonstrates how to export images for a given area of interest (AOI):
+
+```python
+import pathlib
+from utils.s2_gee_utils import export_s2_images  
+
+# Define working directory and AOI
+dir = pathlib.Path().resolve()
+bbox = dir / 'aoi.gpkg' 
+
+# Export Sentinel-2 images from GEE
+export_s2_images(
+    bbox_path=bbox,
+    dates=('2021-08-01', '2021-12-31'),
+    crs='EPSG:32718'
+)
+
+### Phenological modeling
+
 A Gaussian function was used to model crop seasonal phenology, fitting NDVI time series in a way that preserves the maximum amount of information while simultaneously reducing the dimensionality of the data [Potgieter et al., 2013]. The function was parameterized using the following equation:
 
 $$
