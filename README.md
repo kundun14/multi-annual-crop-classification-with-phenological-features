@@ -74,16 +74,16 @@ Optional (for Sentinel-2 download and analysis):
 ## 🧩 Figures
 
 **Figure 1. Sentinel-2 Processing Workflow**  
-![Sentinel 2 workflow](figures/fig_1_s2_workflow.png)
+![Sentinel 2 workflow](figures/fig_1.png)
 
 **Figure 2. Field Characterization**  
 Characterization of farmers’ parcels assessed in the study area.  
 (A) Number of fields per cropland type and season (main and secondary).  
 (B) Field size distribution of parcels where SOC was measured.  
-![Field characterization](figures/fig_2_field_characterization.png)
+![Field characterization](figures/fig_2.png)
 
 **Figure 3. Gaussian NDVI Fitting Example**  
-![Gaussian NDVI fitting](figures/fig_3_gauss_fitting.png)
+![Gaussian NDVI fitting](figures/fig.png)
 
 ---
 
