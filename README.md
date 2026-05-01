@@ -2,7 +2,7 @@
 
 **Integrating machine learning multi-annual crop classification as a proxy of soil management**
 
-**Preprint:** [bioRxiv DOI: xxxxxxx](https://www.biorxiv.org/)
+**Preprint:** [bioRxiv DOI: 10.64898/2025.12.06.692759](https://www.biorxiv.org/content/10.64898/2025.12.06.692759v1)
 
 ---
 
